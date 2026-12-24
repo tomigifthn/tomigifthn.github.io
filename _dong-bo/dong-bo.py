@@ -2,7 +2,7 @@
 """Dựng web 2 (tomigifthn.github.io) từ web 1 (tomigift.com).
 Chạy:  python3 _dong-bo/dong-bo.py <thư mục web 1>
 Mọi nội dung lấy theo web 1; chỉ khác tên miền, số điện thoại/Zalo và thẻ canonical (trỏ về web 1).
-KHÔNG sửa tay index.html, mau/, assets/, data/ của web 2: lần đồng bộ sau sẽ ghi đè. Sửa ở web 1.
+KHÔNG sửa tay index.html, 404.html, mau/, cam-nang/, assets/, data/ của web 2: lần đồng bộ sau sẽ ghi đè. Sửa ở web 1.
 Thư mục _dong-bo không được GitHub Pages xuất bản."""
 import hashlib, json, os, re, shutil, sys
 
@@ -16,8 +16,8 @@ LEFT = re.compile(r'938[ .\-]?455[ .\-]?222')
 TEXT = ('.html', '.js', '.css', '.json', '.svg', '.txt', '.xml')
 # Riêng của web 1, không mang sang: CNAME, _tools, tt (ảnh TikTok), tệp xác minh Google/TikTok, robots, sitemap,
 # hai trang pháp lý và icon dùng cho app TOMI Sale.
-DIRS = ['mau', 'assets', 'data']
-PAGES = ['index.html']
+DIRS = ['mau', 'cam-nang', 'assets', 'data']
+PAGES = ['index.html', '404.html']
 SKIP = {'assets/icon-tomi-sale-1024.png'}
 
 
